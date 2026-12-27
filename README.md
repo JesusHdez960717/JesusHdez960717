@@ -25,12 +25,12 @@
     <td width="50%" valign="top">
       <h3><img src="assets/projects/winter.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/winter">Winter</a></h3>
       <p>A backend framework for the Dart enthusiasts: routes, filters, dependency injection, validation and security. No annotations, no code generation.</p>
-      <p><code>Framework</code> <code>Backend</code> <code>REST APIs</code> <code>Dart</code> · <a href="https://pub.dev/packages/winter">pub.dev</a></p>
+      <p><code>Framework</code> <code>REST APIs</code> <code>Dart</code> · <a href="https://pub.dev/packages/winter"><img src="https://img.shields.io/pub/points/winter?style=flat-square&label=pub.dev&color=5b4a9a" align="center" alt="Winter on pub.dev: pub points"></a></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/projects/feather-io.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/feather-io">Feather IO</a></h3>
       <p>S3, without the weight. A self-hosted storage server compatible with Amazon S3, with a web console, that starts with ~15 MiB of memory.</p>
-      <p><code>Storage</code> <code>S3</code> <code>Self-hosted</code> <code>Dart</code></p>
+      <p><code>Storage</code> <code>S3</code> <code>Self-hosted</code> <code>Dart</code> · <a href="https://railway.com/deploy/feather-io">Deploy</a></p>
     </td>
   </tr>
   <tr>
@@ -42,7 +42,7 @@
     <td width="50%" valign="top">
       <h3><img src="assets/projects/api-gateway.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/api-gateway">API Gateway</a></h3>
       <p>One route to rule them all. A ready-to-deploy gateway in front of your services: manage the routes and search the logs from a web console, without redeploying.</p>
-      <p><code>Gateway</code> <code>Routes</code> <code>HTTP logs</code> <code>Java</code></p>
+      <p><code>Gateway</code> <code>HTTP logs</code> <code>Java</code> <code>GraalVM</code> · <a href="https://railway.app/template/IR4lVv">Deploy</a></p>
     </td>
   </tr>
   <tr>
@@ -72,13 +72,14 @@
 
 | | |
 |---|---|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=flutter" width="40" title="Flutter" alt="Flutter"> <img src="https://skillicons.dev/icons?i=dart" width="40" title="Dart" alt="Dart"> <img src="https://skillicons.dev/icons?i=wasm" width="40" title="WebAssembly" alt="WebAssembly"> <img src="assets/tools/claude-design.svg" width="40" title="Claude Design" alt="Claude Design"> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=java" width="40" title="Java" alt="Java"> <img src="https://skillicons.dev/icons?i=spring" width="40" title="Spring" alt="Spring"> <img src="assets/projects/winter.svg" width="40" title="Winter" alt="Winter"> <img src="https://skillicons.dev/icons?i=docker" width="40" title="Docker" alt="Docker"> <img src="https://skillicons.dev/icons?i=nginx" width="40" title="NGINX" alt="NGINX"> <img src="https://skillicons.dev/icons?i=gradle" width="40" title="Gradle" alt="Gradle"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=flutter" width="40" title="Flutter" alt="Flutter"> <img src="https://skillicons.dev/icons?i=dart" width="40" title="Dart" alt="Dart"> <img src="assets/tools/bloc.svg" width="40" title="Bloc" alt="Bloc"> <img src="https://skillicons.dev/icons?i=wasm" width="40" title="WebAssembly" alt="WebAssembly"> <img src="assets/tools/claude-design.svg" width="40" title="Claude Design" alt="Claude Design"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=java" width="40" title="Java" alt="Java"> <img src="https://skillicons.dev/icons?i=spring" width="40" title="Spring" alt="Spring"> <img src="assets/projects/winter.svg" width="40" title="Winter" alt="Winter"> <img src="https://skillicons.dev/icons?i=kafka" width="40" title="Apache Kafka" alt="Apache Kafka"> <img src="assets/tools/graalvm.svg" width="40" title="GraalVM" alt="GraalVM"> <img src="https://skillicons.dev/icons?i=docker" width="40" title="Docker" alt="Docker"> <img src="https://skillicons.dev/icons?i=nginx" width="40" title="NGINX" alt="NGINX"> <img src="https://skillicons.dev/icons?i=gradle" width="40" title="Gradle" alt="Gradle"> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres" width="40" title="PostgreSQL" alt="PostgreSQL"> <img src="https://skillicons.dev/icons?i=mysql" width="40" title="MySQL" alt="MySQL"> <img src="https://skillicons.dev/icons?i=mongodb" width="40" title="MongoDB" alt="MongoDB"> <img src="https://skillicons.dev/icons?i=sqlite" width="40" title="SQLite" alt="SQLite"> |
 | **Hosting** | <img src="https://skillicons.dev/icons?i=aws" width="40" title="AWS" alt="AWS"> <img src="assets/tools/railway.svg" width="40" title="Railway" alt="Railway"> |
 | **AI** | <img src="assets/tools/claude-code.svg" width="40" title="Claude Code" alt="Claude Code"> |
 | **Version control** | <img src="https://skillicons.dev/icons?i=git" width="40" title="Git" alt="Git"> <img src="https://skillicons.dev/icons?i=github" width="40" title="GitHub" alt="GitHub"> <img src="https://skillicons.dev/icons?i=bitbucket" width="40" title="Bitbucket" alt="Bitbucket"> <img src="https://skillicons.dev/icons?i=gitlab" width="40" title="GitLab" alt="GitLab"> <img src="assets/projects/bonsai.svg" width="40" title="Bonsai" alt="Bonsai"> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=firebase" width="40" title="Firebase" alt="Firebase"> <img src="https://skillicons.dev/icons?i=postman" width="40" title="Postman" alt="Postman"> <img src="https://skillicons.dev/icons?i=idea" width="40" title="IntelliJ IDEA" alt="IntelliJ IDEA"> <img src="https://skillicons.dev/icons?i=androidstudio" width="40" title="Android Studio" alt="Android Studio"> <img src="https://skillicons.dev/icons?i=vscode" width="40" title="VS Code" alt="VS Code"> |
+| **Other** | <img src="https://skillicons.dev/icons?i=githubactions" width="40" title="GitHub Actions" alt="GitHub Actions"> <img src="assets/tools/testcontainers.svg" width="40" title="Testcontainers" alt="Testcontainers"> <img src="assets/tools/flyway.svg" width="40" title="Flyway" alt="Flyway"> <img src="https://skillicons.dev/icons?i=hibernate" width="40" title="Hibernate" alt="Hibernate"> <img src="https://skillicons.dev/icons?i=python" width="40" title="Python" alt="Python"> |
 
 ---
 
@@ -90,4 +91,11 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JesusHdez960717&theme=github_dark" height="195" alt="Stars, commits, pull requests and issues">
   <img src="https://streak-stats.demolab.com/?user=JesusHdez960717&theme=github-dark-blue" height="195" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Root-101/winter/commits"><img src="https://img.shields.io/github/commit-activity/y/Root-101/winter?style=flat-square&label=Winter%20commits&color=5b4a9a" alt="Winter: commits in the last year"></a>
+  <a href="https://github.com/Root-101/feather-io/commits"><img src="https://img.shields.io/github/commit-activity/y/Root-101/feather-io?style=flat-square&label=Feather%20IO%20commits&color=5b4a9a" alt="Feather IO: commits in the last year"></a>
+  <a href="https://github.com/Root-101/dumpling/commits"><img src="https://img.shields.io/github/commit-activity/y/Root-101/dumpling?style=flat-square&label=Dumpling%20commits&color=5b4a9a" alt="Dumpling: commits in the last year"></a>
+  <a href="https://github.com/Root-101/api-gateway/commits"><img src="https://img.shields.io/github/commit-activity/y/Root-101/api-gateway?style=flat-square&label=API%20Gateway%20commits&color=5b4a9a" alt="API Gateway: commits in the last year"></a>
 </p>
