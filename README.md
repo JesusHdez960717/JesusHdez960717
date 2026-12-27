@@ -1,8 +1,11 @@
 <h1 align="center">Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="👋"></h1>
 
 <p align="center">
-  I'm <strong>Jesús Hernández Barrios</strong>, a software engineer living in Mexico 🌎<br>
-  Both <strong>frontend</strong> + <strong>backend</strong> = <strong>fullstack</strong> (me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">)
+  I'm <strong>Jesús Hernández Barrios</strong>, a software engineer living in Mexico 🌎
+</p>
+
+<p align="center">
+  <code>frontend</code> + <code>backend</code> = <strong><code>fullstack</code></strong> ← that's me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">
 </p>
 
 <p align="center">
