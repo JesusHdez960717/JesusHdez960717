@@ -25,43 +25,43 @@
     <td width="50%" valign="top">
       <h3><img src="assets/projects/winter.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/winter">Winter</a></h3>
       <p>A backend framework for the Dart enthusiasts: routes, filters, dependency injection, validation and security. No annotations, no code generation.</p>
-      <p><code>Dart</code> <code>Backend</code> · <a href="https://pub.dev/packages/winter">pub.dev</a></p>
+      <p><code>Framework</code> <code>Backend</code> <code>REST APIs</code> <code>Dart</code> · <a href="https://pub.dev/packages/winter">pub.dev</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/projects/feather-io.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/feather-io">Feather IO</a></h3>
       <p>S3, without the weight. A self-hosted storage server compatible with Amazon S3, with a web console, that starts with ~15 MiB of memory.</p>
-      <p><code>Dart</code> <code>Flutter Web</code> <code>SQLite</code></p>
+      <p><code>Storage</code> <code>S3</code> <code>Self-hosted</code> <code>Dart</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><img src="assets/projects/dumpling.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/dumpling">Dumpling</a></h3>
       <p>Self-hosted database backups, on a schedule. Draw what goes where on a canvas and it streams PostgreSQL dumps to your S3 storage.</p>
-      <p><code>Dart</code> <code>Flutter Web</code> <code>PostgreSQL</code></p>
+      <p><code>Backups</code> <code>PostgreSQL</code> <code>S3</code> <code>Self-hosted</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/projects/api-gateway.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/api-gateway">API Gateway</a></h3>
       <p>One route to rule them all. A ready-to-deploy gateway in front of your services: manage the routes and search the logs from a web console, without redeploying.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>GraalVM</code> <code>Flutter Web</code></p>
+      <p><code>Gateway</code> <code>Routes</code> <code>HTTP logs</code> <code>Java</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><img src="assets/projects/maple.svg" width="40" align="center" alt=""> &nbsp;<a href="https://maple.root101.dev">Maple</a></h3>
       <p>Personal finance on mobile and the web: accounts, operations, categories and upcoming payments.</p>
-      <p><code>Flutter</code> <code>Mobile</code> <code>Web</code></p>
+      <p><code>Finance</code> <code>Mobile</code> <code>Web</code> <code>Flutter</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/projects/bonsai.svg" width="40" align="center" alt=""> &nbsp;<a href="https://bonsai.root101.dev">Bonsai</a></h3>
       <p>Shape your Git history. A visual Git client for Windows and macOS: see every branch and commit at a glance, without opening the terminal.</p>
-      <p><code>Flutter</code> <code>Desktop</code> 🚧 <em>In development</em></p>
+      <p><code>Git</code> <code>Desktop</code> <code>Windows</code> <code>macOS</code></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3><img src="assets/projects/root101.svg" width="40" align="center" alt=""> &nbsp;<a href="https://root101.dev">Root101</a></h3>
       <p>Software engineering, from the root. The home of all these projects, with a live preview of each one.</p>
-      <p><code>Flutter Web</code> · <a href="https://github.com/Root-101/root101-landingpage">Source</a></p>
+      <p><code>Landing page</code> <code>Flutter Web</code> · <a href="https://github.com/Root-101/root101-landingpage">Source</a></p>
     </td>
   </tr>
 </table>
