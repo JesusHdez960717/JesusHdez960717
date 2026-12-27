@@ -1,87 +1,89 @@
-<p align="center"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/></p>
+<h1 align="center">Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="👋"></h1>
+
 <p align="center">
-<p align="center"><img src="https://komarev.com/ghpvc/?username=JesusHdez960717&style=flat-square&color=blue" alt=""></p>
-
-<h1 align="center">hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
-
-
-<p align="left"> 
-I'm :technologist: <strong>Jesús Hernández Barrios</strong>, welcome to my profile.
+  I'm <strong>Jesús Hernández Barrios</strong>, a frontend and backend developer from Mexico 🌎<br>
+  (maybe a full stack <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">).
 </p>
 
-I'm a Frontend and Backend Developer (maybe a Full
-Stack <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">), always looking for
-the next project or challenge that will help improve my training and performance.
-
----
-
-### 🛠 &nbsp;Languages and Tools :
-
-#### :iphone: For frontend:
-
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" title="Dart" alt="Dart" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/android/android-original-wordmark.svg" title="Android"  alt="Android" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/apple/apple-original.svg" title="iOS"  alt="iOS" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/wasm/wasm-original.svg" title="Web"  alt="Web" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" title="Figma"  alt="Figma" width="40" height="40"/>&nbsp;
+<p align="center">
+  At <a href="https://root101.dev"><strong>Root101</strong></a> I build open source tools for developers and apps for people:
+  light, easy to deploy and easy to use.
 </p>
 
-#### :pager: For backend:
-
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL"  alt="PostgreSQL" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB"  alt="MongoDB" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" title="Docker"  alt="Docker" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg" title="NGINX"  alt="NGINX" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/gradle/gradle-original.svg" title="Gradle"  alt="Gradle" width="40" height="40"/>&nbsp;
-</p>
-
-#### :satellite: For general purpose:
-
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" title="Github" alt="Github" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original-wordmark.svg" title="Jira" alt="Jira" width="40" height="40"/>&nbsp;
-</p>
-
-### 🦄 &nbsp;My favorites IDE's / Dev Tools :
-
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg" title="Android Studio" alt="Android Studio" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg" title="Intellij" alt="Intellij" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="40" height="40"/>&nbsp;
-<img src="https://img.icons8.com/windows/32/000000/gitkraken.png" title="GitKraken" alt="GitKraken" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" title="Postman"  alt="Postman" width="40" height="40"/>&nbsp;
+<p align="center">
+  <a href="https://root101.dev"><img src="https://img.shields.io/badge/Root101-root101.dev-5b4a9a?style=flat-square" alt="Website: root101.dev"></a>
+  <a href="mailto:jhernandezb96@gmail.com"><img src="https://img.shields.io/badge/Email-jhernandezb96%40gmail.com-5b4a9a?style=flat-square" alt="Email: jhernandezb96@gmail.com"></a>
+  <img src="https://komarev.com/ghpvc/?username=JesusHdez960717&style=flat-square&color=5b4a9a" alt="Profile views">
 </p>
 
 ---
 
-### 🏆 My Trophies :
+## 🚀 What I'm building
 
-[![trophy](https://github-profile-trophy-orcin-eta.vercel.app/?username=JesusHdez960717)](https://github.com/JesusHdez960717)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/projects/winter.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/winter">Winter</a></h3>
+      <p>A backend framework for the Dart enthusiasts: routes, filters, dependency injection, validation and security. No annotations, no code generation.</p>
+      <p><code>Dart</code> <code>Backend</code> · <a href="https://pub.dev/packages/winter">pub.dev</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/projects/feather-io.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/feather-io">Feather IO</a></h3>
+      <p>S3, without the weight. A self-hosted storage server compatible with Amazon S3, with a web console, that starts with ~15 MiB of memory.</p>
+      <p><code>Dart</code> <code>Flutter Web</code> <code>SQLite</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/projects/dumpling.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/dumpling">Dumpling</a></h3>
+      <p>Self-hosted database backups, on a schedule. Draw what goes where on a canvas and it streams PostgreSQL dumps to your S3 storage.</p>
+      <p><code>Dart</code> <code>Flutter Web</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/projects/api-gateway.svg" width="40" align="center" alt=""> &nbsp;<a href="https://github.com/Root-101/api-gateway">API Gateway</a></h3>
+      <p>One route to rule them all. A ready-to-deploy gateway in front of your services: manage the routes and search the logs from a web console, without redeploying.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>GraalVM</code> <code>Flutter Web</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/projects/maple.svg" width="40" align="center" alt=""> &nbsp;<a href="https://maple.root101.dev">Maple</a></h3>
+      <p>Personal finance on mobile and the web: accounts, operations, categories and upcoming payments.</p>
+      <p><code>Flutter</code> <code>Mobile</code> <code>Web</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/projects/bonsai.svg" width="40" align="center" alt=""> &nbsp;<a href="https://bonsai.root101.dev">Bonsai</a></h3>
+      <p>Shape your Git history. A visual Git client for Windows and macOS: see every branch and commit at a glance, without opening the terminal.</p>
+      <p><code>Flutter</code> <code>Desktop</code> 🚧 <em>In development</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="assets/projects/root101.svg" width="40" align="center" alt=""> &nbsp;<a href="https://root101.dev">Root101</a></h3>
+      <p>Software engineering, from the root. The home of all these projects, with a live preview of each one.</p>
+      <p><code>Flutter Web</code> · <a href="https://github.com/Root-101/root101-landingpage">Source</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🏆 My Stats :
+## 🛠 Languages and tools
 
-[![stats](https://github-readme-streak-stats.herokuapp.com/?user=JesusHdez960717)](https://github.com/JesusHdez960717)
-
-### 🔥 &nbsp; My Stats :
-
-<div align="center">
-  <img height="160px" align="center" src="https://github-readme-stats-sigma-five.vercel.app/api?username=JesusHdez960717&count_private=true&theme=merko&show_icons=true" />
-</div>
+| | |
+|---|---|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=flutter,dart,materialui,wasm,figma" height="40" alt="Flutter, Dart, Material UI, WebAssembly, Figma"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,docker,nginx,gradle" height="40" alt="Java, Spring, PostgreSQL, MySQL, MongoDB, Docker, NGINX, Gradle"> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,firebase,postman,idea,androidstudio,vscode" height="40" alt="Git, GitHub, Firebase, Postman, IntelliJ IDEA, Android Studio, VS Code"> |
 
 ---
 
-### :fax: Contacts:
+## 📊 GitHub stats
 
-- E-Mail :mailbox_closed: : jhernandezb96@gmail.com
-- Location :earth_americas: : Mexico
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JesusHdez960717&theme=github_dark" alt="Contributions in the last year">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JesusHdez960717&theme=github_dark" height="195" alt="Stars, commits, pull requests and issues">
+  <img src="https://streak-stats.demolab.com/?user=JesusHdez960717&theme=github-dark-blue" height="195" alt="Contribution streak">
+</p>
