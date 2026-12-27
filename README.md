@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <code>frontend</code> + <code>backend</code> = <strong><code>fullstack</code></strong> ← that's me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">
+  <code>frontend</code> + <code>backend</code> = <strong><code>fullstack</code></strong> ← that's me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt=""> <em>(one-man army)</em>
 </p>
 
 <p align="center">
