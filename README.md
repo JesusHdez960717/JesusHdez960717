@@ -1,11 +1,11 @@
-<h1 align="center">Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="👋"></h1>
+<h1 align="center">Hey there <img src="assets/wave.gif" width="30" alt="👋"></h1>
 
 <p align="center">
   I'm <strong>Jesús Hernández Barrios</strong>, a software engineer living in Mexico 🌎
 </p>
 
 <p align="center">
-  <code>frontend</code> + <code>backend</code> = <strong><code>fullstack</code></strong> ← that's me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt=""> <em>(one-man army)</em>
+  <code>frontend</code> + <code>backend</code> = <strong><code>fullstack</code></strong> ← that's me <img src="assets/fullstack.gif" width="24" alt=""> <em>(one-man army)</em>
 </p>
 
 <p align="center">
@@ -75,14 +75,14 @@
 
 | | |
 |---|---|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=flutter" width="40" title="Flutter" alt="Flutter"> <img src="https://skillicons.dev/icons?i=dart" width="40" title="Dart" alt="Dart"> <img src="assets/tools/bloc.svg" width="40" title="Bloc" alt="Bloc"> <img src="https://skillicons.dev/icons?i=wasm" width="40" title="WebAssembly" alt="WebAssembly"> <img src="assets/tools/claude-design.svg" width="40" title="Claude Design" alt="Claude Design"> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=java" width="40" title="Java" alt="Java"> <img src="https://skillicons.dev/icons?i=spring" width="40" title="Spring" alt="Spring"> <img src="https://skillicons.dev/icons?i=cs" width="40" title="C#" alt="C#"> <img src="https://skillicons.dev/icons?i=dotnet" width="40" title=".NET" alt=".NET"> <img src="assets/projects/winter.svg" width="40" title="Winter" alt="Winter"> <img src="https://skillicons.dev/icons?i=kafka" width="40" title="Apache Kafka" alt="Apache Kafka"> <img src="assets/tools/graalvm.svg" width="40" title="GraalVM" alt="GraalVM"> <img src="https://skillicons.dev/icons?i=docker" width="40" title="Docker" alt="Docker"> <img src="https://skillicons.dev/icons?i=nginx" width="40" title="NGINX" alt="NGINX"> <img src="https://skillicons.dev/icons?i=gradle" width="40" title="Gradle" alt="Gradle"> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres" width="40" title="PostgreSQL" alt="PostgreSQL"> <img src="https://skillicons.dev/icons?i=mysql" width="40" title="MySQL" alt="MySQL"> <img src="https://skillicons.dev/icons?i=mongodb" width="40" title="MongoDB" alt="MongoDB"> <img src="https://skillicons.dev/icons?i=sqlite" width="40" title="SQLite" alt="SQLite"> |
-| **Hosting** | <img src="https://skillicons.dev/icons?i=aws" width="40" title="AWS" alt="AWS"> <img src="assets/tools/railway.svg" width="40" title="Railway" alt="Railway"> |
+| **Frontend** | <img src="assets/tools/flutter.svg" width="40" title="Flutter" alt="Flutter"> <img src="assets/tools/dart.svg" width="40" title="Dart" alt="Dart"> <img src="assets/tools/bloc.svg" width="40" title="Bloc" alt="Bloc"> <img src="assets/tools/wasm.svg" width="40" title="WebAssembly" alt="WebAssembly"> <img src="assets/tools/claude-design.svg" width="40" title="Claude Design" alt="Claude Design"> |
+| **Backend** | <img src="assets/tools/java.svg" width="40" title="Java" alt="Java"> <img src="assets/tools/spring.svg" width="40" title="Spring" alt="Spring"> <img src="assets/tools/cs.svg" width="40" title="C#" alt="C#"> <img src="assets/tools/dotnet.svg" width="40" title=".NET" alt=".NET"> <img src="assets/projects/winter.svg" width="40" title="Winter" alt="Winter"> <img src="assets/tools/kafka.svg" width="40" title="Apache Kafka" alt="Apache Kafka"> <img src="assets/tools/graalvm.svg" width="40" title="GraalVM" alt="GraalVM"> <img src="assets/tools/docker.svg" width="40" title="Docker" alt="Docker"> <img src="assets/tools/nginx.svg" width="40" title="NGINX" alt="NGINX"> <img src="assets/tools/gradle.svg" width="40" title="Gradle" alt="Gradle"> |
+| **Databases** | <img src="assets/tools/postgres.svg" width="40" title="PostgreSQL" alt="PostgreSQL"> <img src="assets/tools/mysql.svg" width="40" title="MySQL" alt="MySQL"> <img src="assets/tools/mongodb.svg" width="40" title="MongoDB" alt="MongoDB"> <img src="assets/tools/sqlite.svg" width="40" title="SQLite" alt="SQLite"> |
+| **Hosting** | <img src="assets/tools/aws.svg" width="40" title="AWS" alt="AWS"> <img src="assets/tools/railway.svg" width="40" title="Railway" alt="Railway"> |
 | **AI** | <img src="assets/tools/claude-code.svg" width="40" title="Claude Code" alt="Claude Code"> |
-| **Version control** | <img src="https://skillicons.dev/icons?i=git" width="40" title="Git" alt="Git"> <img src="https://skillicons.dev/icons?i=github" width="40" title="GitHub" alt="GitHub"> <img src="https://skillicons.dev/icons?i=bitbucket" width="40" title="Bitbucket" alt="Bitbucket"> <img src="https://skillicons.dev/icons?i=gitlab" width="40" title="GitLab" alt="GitLab"> <img src="assets/projects/bonsai.svg" width="40" title="Bonsai" alt="Bonsai"> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=firebase" width="40" title="Firebase" alt="Firebase"> <img src="https://skillicons.dev/icons?i=postman" width="40" title="Postman" alt="Postman"> <img src="https://skillicons.dev/icons?i=idea" width="40" title="IntelliJ IDEA" alt="IntelliJ IDEA"> <img src="https://skillicons.dev/icons?i=androidstudio" width="40" title="Android Studio" alt="Android Studio"> <img src="https://skillicons.dev/icons?i=vscode" width="40" title="VS Code" alt="VS Code"> |
-| **Other** | <img src="https://skillicons.dev/icons?i=githubactions" width="40" title="GitHub Actions" alt="GitHub Actions"> <img src="assets/tools/testcontainers.svg" width="40" title="Testcontainers" alt="Testcontainers"> <img src="assets/tools/flyway.svg" width="40" title="Flyway" alt="Flyway"> <img src="https://skillicons.dev/icons?i=hibernate" width="40" title="Hibernate" alt="Hibernate"> |
+| **Version control** | <img src="assets/tools/git.svg" width="40" title="Git" alt="Git"> <img src="assets/tools/github.svg" width="40" title="GitHub" alt="GitHub"> <img src="assets/tools/bitbucket.svg" width="40" title="Bitbucket" alt="Bitbucket"> <img src="assets/tools/gitlab.svg" width="40" title="GitLab" alt="GitLab"> <img src="assets/projects/bonsai.svg" width="40" title="Bonsai" alt="Bonsai"> |
+| **Tools** | <img src="assets/tools/firebase.svg" width="40" title="Firebase" alt="Firebase"> <img src="assets/tools/postman.svg" width="40" title="Postman" alt="Postman"> <img src="assets/tools/idea.svg" width="40" title="IntelliJ IDEA" alt="IntelliJ IDEA"> <img src="assets/tools/androidstudio.svg" width="40" title="Android Studio" alt="Android Studio"> <img src="assets/tools/vscode.svg" width="40" title="VS Code" alt="VS Code"> |
+| **Other** | <img src="assets/tools/githubactions.svg" width="40" title="GitHub Actions" alt="GitHub Actions"> <img src="assets/tools/testcontainers.svg" width="40" title="Testcontainers" alt="Testcontainers"> <img src="assets/tools/flyway.svg" width="40" title="Flyway" alt="Flyway"> <img src="assets/tools/hibernate.svg" width="40" title="Hibernate" alt="Hibernate"> |
 
 ---
 
