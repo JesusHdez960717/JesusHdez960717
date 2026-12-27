@@ -2,7 +2,7 @@
 
 <p align="center">
   I'm <strong>Jesús Hernández Barrios</strong>, a software engineer living in Mexico 🌎<br>
-  Both frontend + backend = fullstack (me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">)
+  Both <strong>frontend</strong> + <strong>backend</strong> = <strong>fullstack</strong> (me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">)
 </p>
 
 <p align="center">
