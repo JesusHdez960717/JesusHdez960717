@@ -72,9 +72,9 @@
 
 | | |
 |---|---|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=flutter,dart,materialui,wasm,figma" height="40" alt="Flutter, Dart, Material UI, WebAssembly, Figma"> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,docker,nginx,gradle" height="40" alt="Java, Spring, PostgreSQL, MySQL, MongoDB, Docker, NGINX, Gradle"> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,firebase,postman,idea,androidstudio,vscode" height="40" alt="Git, GitHub, Firebase, Postman, IntelliJ IDEA, Android Studio, VS Code"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=flutter" width="40" title="Flutter" alt="Flutter"> <img src="https://skillicons.dev/icons?i=dart" width="40" title="Dart" alt="Dart"> <img src="https://skillicons.dev/icons?i=materialui" width="40" title="Material UI" alt="Material UI"> <img src="https://skillicons.dev/icons?i=wasm" width="40" title="WebAssembly" alt="WebAssembly"> <img src="https://skillicons.dev/icons?i=figma" width="40" title="Figma" alt="Figma"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=java" width="40" title="Java" alt="Java"> <img src="https://skillicons.dev/icons?i=spring" width="40" title="Spring" alt="Spring"> <img src="https://skillicons.dev/icons?i=postgres" width="40" title="PostgreSQL" alt="PostgreSQL"> <img src="https://skillicons.dev/icons?i=mysql" width="40" title="MySQL" alt="MySQL"> <img src="https://skillicons.dev/icons?i=mongodb" width="40" title="MongoDB" alt="MongoDB"> <img src="https://skillicons.dev/icons?i=docker" width="40" title="Docker" alt="Docker"> <img src="https://skillicons.dev/icons?i=nginx" width="40" title="NGINX" alt="NGINX"> <img src="https://skillicons.dev/icons?i=gradle" width="40" title="Gradle" alt="Gradle"> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git" width="40" title="Git" alt="Git"> <img src="https://skillicons.dev/icons?i=github" width="40" title="GitHub" alt="GitHub"> <img src="https://skillicons.dev/icons?i=firebase" width="40" title="Firebase" alt="Firebase"> <img src="https://skillicons.dev/icons?i=postman" width="40" title="Postman" alt="Postman"> <img src="https://skillicons.dev/icons?i=idea" width="40" title="IntelliJ IDEA" alt="IntelliJ IDEA"> <img src="https://skillicons.dev/icons?i=androidstudio" width="40" title="Android Studio" alt="Android Studio"> <img src="https://skillicons.dev/icons?i=vscode" width="40" title="VS Code" alt="VS Code"> |
 
 ---
 
