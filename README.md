@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://root101.dev"><img src="https://img.shields.io/badge/Root101-root101.dev-5b4a9a?style=flat-square" alt="Website: root101.dev"></a>
   <a href="mailto:jhernandezb96@gmail.com"><img src="https://img.shields.io/badge/Email-jhernandezb96%40gmail.com-5b4a9a?style=flat-square" alt="Email: jhernandezb96@gmail.com"></a>
-  <img src="https://komarev.com/ghpvc/?username=JesusHdez960717&style=flat-square&color=5b4a9a" alt="Profile views">
+  <a href="https://pub.dev/packages/winter"><img src="https://img.shields.io/pub/dm/winter?style=flat-square&label=Winter%20downloads&color=5b4a9a" alt="Winter downloads per month on pub.dev"></a>
 </p>
 
 ---
