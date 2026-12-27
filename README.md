@@ -1,8 +1,8 @@
 <h1 align="center">Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="👋"></h1>
 
 <p align="center">
-  I'm <strong>Jesús Hernández Barrios</strong>, a frontend and backend developer from Mexico 🌎<br>
-  (maybe a full stack <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">).
+  I'm <strong>Jesús Hernández Barrios</strong>, a software engineer living in Mexico 🌎<br>
+  Both frontend + backend = fullstack (me <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24" alt="">)
 </p>
 
 <p align="center">
